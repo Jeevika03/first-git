@@ -1,1 +1,3 @@
+
 print("divide:",10/6)
+
